@@ -215,6 +215,8 @@ When you want to have multiple fluentd. For example push to multiple destination
 You need to use `FLUENT_POS_EXTRA_DIR` add additional directory for pos file.
 Otherwise they share same pos file. You may found some log only on one destination.
 
+Older images used `/var/log/fluentd-startupscript.log.pos` for `/var/log/startupscript.log` even when `FLUENT_POS_EXTRA_DIR` was set. Current images use `/var/log/<FLUENT_POS_EXTRA_DIR>/fluentd-startupscript.log.pos` instead. If that file does not exist, Fluentd starts at the end of `/var/log/startupscript.log` and skips lines written during the upgrade. To read them, copy `/var/log/fluentd-startupscript.log.pos` into `/var/log/<FLUENT_POS_EXTRA_DIR>/` on each node, after the old pods stop and before the new pods start. Do this for each DaemonSet, but do not overwrite the new file if it already exists. If several DaemonSets shared the old file, they all resume from the last position written to it.
+
 ## Note
 
 ### kafka image doesn't support zookeeper parameters
