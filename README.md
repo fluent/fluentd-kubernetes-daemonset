@@ -27,170 +27,170 @@ See also dockerhub tags page: https://hub.docker.com/r/fluent/fluentd-kubernetes
 
 ##### Multi-Arch images
 - `Azureblob`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-azureblob-1`
 - `Cloudwatch`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-cloudwatch-1`
 - `Datadog`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-datadog-1`
 - `Elasticsearch8`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch8-1`
 - `Elasticsearch9`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch9-1`
 - `Forward`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-forward-1`
 - `Gcs`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-gcs-1`
 - `Graylog`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-graylog-1`
 - `Kafka2`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka2-1`
 - `Kafka`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka-1`
 - `Kinesis`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kinesis-1`
 - `Logentries`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logentries-1`
 - `Loggly`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-loggly-1`
 - `Logzio`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logzio-1`
 - `Opensearch`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-opensearch-1`
 - `Papertrail`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-papertrail-1`
 - `S3`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-s3-1`
 - `Syslog`
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-syslog-1`
 
 ##### x86_64 images
 - `Azureblob` [Dockerfile](docker-image/v1.20/debian-azureblob/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-azureblob-amd64-1`
 - `Cloudwatch` [Dockerfile](docker-image/v1.20/debian-cloudwatch/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-cloudwatch-amd64-1`
 - `Datadog` [Dockerfile](docker-image/v1.20/debian-datadog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-datadog-amd64-1`
 - `Elasticsearch8` [Dockerfile](docker-image/v1.20/debian-elasticsearch8/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch8-amd64-1`
 - `Elasticsearch9` [Dockerfile](docker-image/v1.20/debian-elasticsearch9/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch9-amd64-1`
 - `Forward` [Dockerfile](docker-image/v1.20/debian-forward/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-forward-amd64-1`
 - `Gcs` [Dockerfile](docker-image/v1.20/debian-gcs/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-gcs-amd64-1`
 - `Graylog` [Dockerfile](docker-image/v1.20/debian-graylog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-graylog-amd64-1`
 - `Kafka2` [Dockerfile](docker-image/v1.20/debian-kafka2/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka2-amd64-1`
 - `Kafka` [Dockerfile](docker-image/v1.20/debian-kafka/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka-amd64-1`
 - `Kinesis` [Dockerfile](docker-image/v1.20/debian-kinesis/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kinesis-amd64-1`
 - `Logentries` [Dockerfile](docker-image/v1.20/debian-logentries/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logentries-amd64-1`
 - `Loggly` [Dockerfile](docker-image/v1.20/debian-loggly/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-loggly-amd64-1`
 - `Logzio` [Dockerfile](docker-image/v1.20/debian-logzio/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logzio-amd64-1`
 - `Opensearch` [Dockerfile](docker-image/v1.20/debian-opensearch/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-opensearch-amd64-1`
 - `Papertrail` [Dockerfile](docker-image/v1.20/debian-papertrail/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-papertrail-amd64-1`
 - `S3` [Dockerfile](docker-image/v1.20/debian-s3/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-s3-amd64-1`
 - `Syslog` [Dockerfile](docker-image/v1.20/debian-syslog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-amd64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-amd64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-syslog-amd64-1`
 
 ##### arm64 images
 - `Azureblob` [Dockerfile](docker-image/v1.20/arm64/debian-azureblob/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-azureblob-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-azureblob-arm64-1`
 - `Cloudwatch` [Dockerfile](docker-image/v1.20/arm64/debian-cloudwatch/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-cloudwatch-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-cloudwatch-arm64-1`
 - `Datadog` [Dockerfile](docker-image/v1.20/arm64/debian-datadog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-datadog-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-datadog-arm64-1`
 - `Elasticsearch8` [Dockerfile](docker-image/v1.20/arm64/debian-elasticsearch8/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch8-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch8-arm64-1`
 - `Elasticsearch9` [Dockerfile](docker-image/v1.20/arm64/debian-elasticsearch9/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-elasticsearch9-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-elasticsearch9-arm64-1`
 - `Forward` [Dockerfile](docker-image/v1.20/arm64/debian-forward/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-forward-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-forward-arm64-1`
 - `Gcs` [Dockerfile](docker-image/v1.20/arm64/debian-gcs/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-gcs-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-gcs-arm64-1`
 - `Graylog` [Dockerfile](docker-image/v1.20/arm64/debian-graylog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-graylog-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-graylog-arm64-1`
 - `Kafka2` [Dockerfile](docker-image/v1.20/arm64/debian-kafka2/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka2-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka2-arm64-1`
 - `Kafka` [Dockerfile](docker-image/v1.20/arm64/debian-kafka/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kafka-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kafka-arm64-1`
 - `Kinesis` [Dockerfile](docker-image/v1.20/arm64/debian-kinesis/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-kinesis-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-kinesis-arm64-1`
 - `Logentries` [Dockerfile](docker-image/v1.20/arm64/debian-logentries/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logentries-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logentries-arm64-1`
 - `Loggly` [Dockerfile](docker-image/v1.20/arm64/debian-loggly/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-loggly-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-loggly-arm64-1`
 - `Logzio` [Dockerfile](docker-image/v1.20/arm64/debian-logzio/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-logzio-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-logzio-arm64-1`
 - `Opensearch` [Dockerfile](docker-image/v1.20/arm64/debian-opensearch/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-opensearch-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-opensearch-arm64-1`
 - `Papertrail` [Dockerfile](docker-image/v1.20/arm64/debian-papertrail/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-papertrail-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-papertrail-arm64-1`
 - `S3` [Dockerfile](docker-image/v1.20/arm64/debian-s3/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-s3-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-s3-arm64-1`
 - `Syslog` [Dockerfile](docker-image/v1.20/arm64/debian-syslog/Dockerfile)
-  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-arm64-1.1`
+  - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20.1-debian-syslog-arm64-1.2`
   - `docker pull fluent/fluentd-kubernetes-daemonset:v1.20-debian-syslog-arm64-1`
 
 
@@ -345,6 +345,8 @@ This is from [nekop's japanese article](https://nekop.hatenablog.com/entry/2018/
 When you want to have multiple fluentd. For example push to multiple destination like: elsticsearch + S3.
 You need to use `FLUENT_POS_EXTRA_DIR` add additional directory for pos file.
 Otherwise they share same pos file. You may found some log only on one destination.
+
+Older images used `/var/log/fluentd-startupscript.log.pos` for `/var/log/startupscript.log` even when `FLUENT_POS_EXTRA_DIR` was set. Current images use `/var/log/<FLUENT_POS_EXTRA_DIR>/fluentd-startupscript.log.pos` instead. If that file does not exist, Fluentd starts at the end of `/var/log/startupscript.log` and skips lines written during the upgrade. To read them, copy `/var/log/fluentd-startupscript.log.pos` into `/var/log/<FLUENT_POS_EXTRA_DIR>/` on each node, after the old pods stop and before the new pods start. Do this for each DaemonSet, but do not overwrite the new file if it already exists. If several DaemonSets shared the old file, they all resume from the last position written to it.
 
 ## Note
 
