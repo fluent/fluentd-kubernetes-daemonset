@@ -158,12 +158,13 @@
   @id out_gcs
   project "#{ENV['GCS_BUCKET_PROJECT']}"
   bucket "#{ENV['GCS_BUCKET_NAME']}"
-  object_key_format %{path}%{time_slice}/%{hostname}/%{index}.%{file_extension}
+  object_key_format %{path}%Y/%m/%d/%{hostname}/%{index}.%{file_extension}
   path logs/
-  buffer_path /var/log/fluentd-buffers/gcs.buffer
-  time_slice_format %Y/%m/%d
-  time_slice_wait 10m
-  utc
+  <buffer time>
+    timekey 1d
+    timekey_wait 10m
+    timekey_use_utc true
+  </buffer>
 </match>
 <% when "azureblob"%>
 <match **>
